@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="swoop-bg" x1="48" y1="32" x2="464" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D4ED8" />
+      <stop offset="55%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#0EA5E9" />
+    </linearGradient>
+    <linearGradient id="swoop-shine" x1="256" y1="0" x2="256" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded squircle app icon base -->
+  <rect x="24" y="24" width="464" height="464" rx="112" fill="url(#swoop-bg)" />
+  <rect x="26" y="26" width="460" height="460" rx="110" stroke="url(#swoop-shine)" stroke-width="4" />
+
+  <!-- Stylized swooping downward arrow / wing -->
+  <path
+    d="M342 124C276 124 236 164 236 226V312"
+    stroke="#FFFFFF"
+    stroke-width="44"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M164 248L236 320L308 248"
+    stroke="#FFFFFF"
+    stroke-width="44"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Crisp landing tray line -->
+  <path
+    d="M148 386H364"
+    stroke="#FFFFFF"
+    stroke-opacity="0.92"
+    stroke-width="36"
+    stroke-linecap="round"
+  />
+</svg>
