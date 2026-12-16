@@ -13,6 +13,9 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/trappyklaban/swoop/releases/latest">
+    <img src="https://img.shields.io/github/v/release/trappyklaban/swoop?style=flat-square&color=2563EB&label=St%C3%A1hnout" alt="Nejnovější verze" />
+  </a>
   <img src="https://img.shields.io/badge/Electron-35-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron" />
   <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
   <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -48,7 +51,18 @@
 
 ---
 
-## 🛠️ Jak aplikaci spustit
+## ⬇️ Stažení pro Windows
+
+Nejnovější hotovou verzi najdeš přímo v **[GitHub Releases](https://github.com/trappyklaban/swoop/releases/latest)**:
+
+- **Instalátor:** `Swoop-Setup-1.0.0.exe` — klasický Windows instalátor se zástupcem v nabídce Start a na ploše
+- **Portable verze:** `Swoop-Portable-1.0.0.exe` — spustíš rovnou bez instalace
+
+> Nic dalšího není potřeba instalovat — `ffmpeg` je součástí balíčku a `yt-dlp` se při prvním spuštění stáhne automaticky.
+
+---
+
+## 🛠️ Spuštění ze zdrojového kódu
 
 ### Požadavky
 - [Node.js](https://nodejs.org/) 20 nebo novější

@@ -13,6 +13,9 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/trappyklaban/swoop/releases/latest">
+    <img src="https://img.shields.io/github/v/release/trappyklaban/swoop?style=flat-square&color=2563EB&label=Download" alt="Latest Release" />
+  </a>
   <img src="https://img.shields.io/badge/Electron-35-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron" />
   <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
   <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -48,7 +51,18 @@
 
 ---
 
-## 🛠️ Quick Start
+## ⬇️ Download (Windows)
+
+Grab the latest ready-to-use build from **[GitHub Releases](https://github.com/trappyklaban/swoop/releases/latest)**:
+
+- **Installer:** `Swoop-Setup-1.0.0.exe` — standard Windows installer with Start Menu & Desktop shortcuts
+- **Portable:** `Swoop-Portable-1.0.0.exe` — run directly without installation
+
+> No extra setup needed — `ffmpeg` is bundled and `yt-dlp` downloads automatically on first launch.
+
+---
+
+## 🛠️ Run from Source
 
 ### Prerequisites
 - [Node.js](https://nodejs.org/) 20 or newer
